@@ -110,7 +110,7 @@ const state = {
   key: LS.get('key',''), account: LS.get('account',null), usage:null,
   recent: LS.get('recent',[]), savedAssets: LS.get('savedAssets',[]), savedCreators: LS.get('savedCreators',[]),
   watch: LS.get('watch',[]), builder: LS.get('builder',{title:'',kws:[],file:'',cat:''}), builderSets: LS.get('builderSets',[]),
-  geminiKey: LS.get('geminiKey',''), geminiModel: LS.get('geminiModel','gemini-2.5-flash'), driveClientId: LS.get('driveClientId',''),
+  geminiKey: LS.get('geminiKey',''), geminiModel: LS.get('geminiModel','gemini-3.5-flash'), driveClientId: LS.get('driveClientId',''),
   license: LS.get('license',''), licenseInfo:null,
   history: LS.get('historyIndex',[]),
   results:null, loading:false, error:'', run:null, batch:null,
