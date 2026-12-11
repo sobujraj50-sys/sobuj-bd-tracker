@@ -3,7 +3,7 @@
    - Apify API: always network (never cached — usage and scans must be live)
    - Fonts & Adobe Stock thumbnails: cached at runtime (stale-while-revalidate)
    Bump VERSION whenever you upload a new index.html so users get the update. */
-const VERSION = 'v2.0.0';
+const VERSION = 'v2.0.1';
 const SHELL = `sbt-shell-${VERSION}`;
 const RUNTIME = 'sbt-runtime';
 const SHELL_FILES = [

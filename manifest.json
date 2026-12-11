@@ -2,14 +2,10 @@
   "name": "SOBUJ BD TRACKER",
   "short_name": "SOBUJ BD",
   "description": "Adobe Stock keyword research and portfolio tracker. Scans run on your own Apify account.",
-  "id": "./",
-  "start_url": "./index.html",
-  "scope": "./",
+  "id": "/sobuj-bd-tracker/",
+  "start_url": "/sobuj-bd-tracker/index.html",
+  "scope": "/sobuj-bd-tracker/",
   "display": "standalone",
-  "display_override": [
-    "window-controls-overlay",
-    "standalone"
-  ],
   "orientation": "any",
   "background_color": "#03060d",
   "theme_color": "#0f172a",
@@ -43,7 +39,7 @@
     {
       "name": "Keyword Research",
       "short_name": "Keywords",
-      "url": "./index.html?mode=keywords",
+      "url": "/sobuj-bd-tracker/index.html?mode=keywords",
       "icons": [
         {
           "src": "icons/icon-192.png",
@@ -54,7 +50,7 @@
     {
       "name": "Portfolio Tracker",
       "short_name": "Portfolio",
-      "url": "./index.html?mode=portfolio",
+      "url": "/sobuj-bd-tracker/index.html?mode=portfolio",
       "icons": [
         {
           "src": "icons/icon-192.png",
@@ -65,7 +61,7 @@
     {
       "name": "Keyword Builder",
       "short_name": "Builder",
-      "url": "./index.html?mode=builder",
+      "url": "/sobuj-bd-tracker/index.html?mode=builder",
       "icons": [
         {
           "src": "icons/icon-192.png",
@@ -76,7 +72,7 @@
     {
       "name": "Seasonal Calendar",
       "short_name": "Calendar",
-      "url": "./index.html?mode=calendar",
+      "url": "/sobuj-bd-tracker/index.html?mode=calendar",
       "icons": [
         {
           "src": "icons/icon-192.png",
